@@ -1,0 +1,18 @@
+Welcome to the colab-git wiki!
+Sistema de gestion de estudiantes Roles: profesor estudiante preceptor directivo
+
+COMO profesor QUIERO un sistema para cargar notas de estudiante determinado modificar notas de estudiante determinado y materia determinada Borrar nota de estudiante determinado y materia determinada dejar observación de estudiante determinado tiempo materia determinada PARA poder calcular el promedio de estudiante determinado en materia determinada poder verificar su condición del estudiante en determinada materia
+
+Funcionalidades:
+
+COMO estudiante QUIERO ingresar al sistema ver mis notas en determinada materia ver mi condición en determinada materia Dejar observación a profesor, preceptor y directivo de ser necesario. PARA
+
+Funcionalidades:
+
+COMO preceptor QUIERO ver las notas determinado estudiante en determinada materia ver la condición de determinado estudiante en determinada materia. Agregar faltas Dejar observación a profesor, estudiante y directivo de ser necesario. PARA controlar la matrícula
+
+Funcionalidades:
+
+Como directivo QUIERO ver las notas determinado estudiante en determinada materia ver la condición de determinado estudiante en determinada materia. ver y agregar faltas. Verificar documentación de determinado estudiante. Dejar observación a profesor, estudiante y preceptor de ser necesario PARA controlar la matrícula y poder informar a autoridades del ministerio.
+
+Funcionalidades:
